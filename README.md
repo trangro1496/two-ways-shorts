@@ -23,6 +23,6 @@ Then ask Claude: *"Use two-ways-shorts: give me 8 topics for [my niche] and gate
 The **full kit** adds a Remotion template that renders any script to a 1080×1920 MP4 in one command (battery, rock, jar and clock objects, stick figure poses, captions, loop), 10 ready scripts and sample videos.
 → **[Get the kit on Gumroad](https://misatrangro.gumroad.com/l/two-ways-shorts)** · free playbook also on [Gumroad](https://misatrangro.gumroad.com/l/two-ways-shorts-free)
 
-More from the same maker: [PM Review Skills](https://github.com/trangro1496/claude-pm-skills) · [Motion Shelf](https://github.com/trangro1496/motion-shelf) · [Landing Page Audit](https://github.com/trangro1496/landing-page-audit) · [Funnel Math](https://github.com/trangro1496/funnel-math)
+More from the same maker: [PM Review Skills](https://github.com/trangro1496/claude-pm-skills) · [Motion Shelf](https://github.com/trangro1496/motion-shelf) · [Landing Page Audit](https://github.com/trangro1496/landing-page-audit) · [Funnel Math](https://github.com/trangro1496/funnel-math) · [Objection Flip](https://github.com/trangro1496/objection-flip)
 
 MIT licence.
